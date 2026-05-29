@@ -1,0 +1,22 @@
+
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAEiI40xKZCWutfsaWuZJreutkGvYGTa4U",
+  authDomain: "pawtitaseco.firebaseapp.com",
+  projectId: "pawtitaseco",
+  storageBucket: "pawtitaseco.firebasestorage.app",
+  messagingSenderId: "953729799595",
+  appId: "1:953729799595:web:9f86be42e0765987936eee",
+  measurementId: "G-52T7C12XYE"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
+
+npm install -g firebase-tools
